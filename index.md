@@ -1,10 +1,10 @@
 # MeshFrost – Integritetspolicy / Privacy Policy
 
-Senast uppdaterad / Last updated: 8 december 2026 / 8 December 2026
+Senast uppdaterad / Last updated: 15 december 2026 / 15 December 2026
 
 ## Svenska
 
-**Utvecklare:** Miroslav Drvenica, Sverige. **Kontakt:** miroslav_drvenica@proton.me
+**Utvecklare:** MeshFrost. **Kontakt:** meshfrost@proton.me
 
 MeshFrost är en app för krypterad kommunikation mellan närliggande telefoner via Bluetooth Low Energy. Appen har inga användarkonton och ingen server.
 
@@ -32,13 +32,13 @@ Appen riktar sig inte till barn under 13 år.
 Ändringar publiceras på den här sidan med nytt datum.
 
 ### Kontakt
-Frågor om integritet: miroslav_drvenica@proton.me
+Frågor om integritet: meshfrost@proton.me
 
 ---
 
 ## English
 
-**Developer:** Miroslav Drvenica, Sweden. **Contact:** miroslav_drvenica@proton.me
+**Developer:** MeshFrost. **Contact:** meshfrost@proton.me
 
 MeshFrost is an app for encrypted communication between nearby phones over Bluetooth Low Energy. The app has no user accounts and no server.
 
@@ -66,4 +66,4 @@ The app is not directed at children under 13.
 Changes are published on this page with a new date.
 
 ### Contact
-Privacy questions: miroslav_drvenica@proton.me
+Privacy questions: meshfrost@proton.me
