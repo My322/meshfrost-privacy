@@ -20,7 +20,7 @@ MeshFrost är en app för krypterad kommunikation mellan närliggande telefoner 
 - Vi säljer inga uppgifter.
 
 ### Delning
-Meddelanden till alla (broadcast) kan läsas av MeshFrost-telefoner i närheten som du har godkänt, även om de använder ett annat mesh-ID eller en annan lösenfras. Gruppmeddelanden kan bara läsas av gruppens medlemmar, som har bevisat att de kan samma mesh-ID och lösenfras. Andra MeshFrost-telefoner i närheten kan vidarebefordra krypterad trafik utan att kunna läsa den.
+Meddelanden till alla (broadcast) är en öppen kanal: de kan läsas av alla MeshFrost-telefoner inom räckhåll, oavsett vilket mesh-ID och vilken lösenfras de har. Gruppmeddelanden kan bara läsas av gruppens medlemmar, som har bevisat att de kan samma mesh-ID och lösenfras. Andra MeshFrost-telefoner i närheten kan vidarebefordra krypterad trafik utan att kunna läsa den.
 
 ### Radering
 Du tar bort alla lokala uppgifter genom att avinstallera appen eller rensa appens data i Android-inställningarna.
@@ -54,7 +54,7 @@ MeshFrost is an app for encrypted communication between nearby phones over Bluet
 - We do not sell any data.
 
 ### Sharing
-Messages to everyone (broadcast) can be read by nearby MeshFrost phones that you have approved, even if they use a different mesh ID or passphrase. Group messages can only be read by the group's members, who have proven they know the same mesh ID and passphrase. Other nearby MeshFrost phones may relay encrypted traffic without being able to read it.
+Messages to everyone (broadcast) are an open channel: any MeshFrost phone within range can read them, whatever mesh ID or passphrase it uses. Group messages can only be read by the group's members, who have proven they know the same mesh ID and passphrase. Other nearby MeshFrost phones may relay encrypted traffic without being able to read it.
 
 ### Deletion
 You remove all local data by uninstalling the app or clearing the app's data in Android settings.
